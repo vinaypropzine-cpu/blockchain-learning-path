@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Beacon Chain",
+    "level": "III",
+    "category": "B",
+    "description": "The foundational proof-of-stake layer of Ethereum."
+  },
+  {
+    "id": 2,
+    "title": "Blocks",
+    "level": "I",
+    "category": "B",
+    "description": "The fundamental data units of a blockchain."
+  },
+  {
+    "id": 3,
+    "title": "Consensus Mechanisms",
+    "level": "II",
+    "category": "C",
+    "description": "Algorithms used to achieve agreement on a single data value."
+  }
+]
